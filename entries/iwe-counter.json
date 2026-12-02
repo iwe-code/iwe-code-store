@@ -13,7 +13,7 @@
   },
   "version": "0.1.0",
   "license": "Apache-2.0",
-  "author": "IWE Code",
+  "author": "QIWE Code",
   "minAppVersion": "1.6.8",
   "dependencies": {},
   "platforms": [
@@ -24,7 +24,7 @@
     "windows-x86",
     "windows-x86_64"
   ],
-  "source": "https://github.com/iwe-code/iwe-code-packages",
-  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/iwe-counter-v0.1.0/iwe-counter-0.1.0.iwe-module",
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/iwe-counter-v0.1.0/qiwe-counter-0.1.0.qiwe-module",
   "sha256": "e8bc1a9346ffa0f06446c67703db70301dde38d4da0b2bfb030b9f5324873194"
 }

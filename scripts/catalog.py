@@ -1,4 +1,4 @@
-"""Validate versioned package records and generate the public IWE catalog."""
+"""Validate versioned package records and generate the public QIWE Code catalog."""
 import argparse
 import hashlib
 import json
@@ -8,7 +8,6 @@ from graphlib import TopologicalSorter
 from pathlib import Path
 from urllib.parse import urlsplit
 from urllib.request import HTTPRedirectHandler, Request, build_opener
-
 
 ID = r"[a-z][a-z0-9-]{0,63}"
 NUMBER = r"(?:0|[1-9][0-9]*)"
@@ -20,9 +19,12 @@ TARGETS = {
     "macos-aarch64", "macos-x86_64", "linux-x86_64", "linux-x86",
     "linux-aarch64", "windows-x86_64", "windows-x86", "windows-aarch64",
 }
-KINDS = {"theme": ".json", "module": ".iwe-module", "language": ".iwe-language"}
+KINDS = {"theme": ".json", "module": ".qiwe-module", "language": ".qiwe-language"}
 LIMITS = {"theme": 256 * 1024, "module": 128 << 20, "language": 128 << 20}
-FIELDS = set("id kind name description author version source license minAppVersion platforms dependencies url sha256".split())
+FIELDS = {
+    "id", "kind", "name", "description", "author", "version", "source", "license",
+    "minAppVersion", "platforms", "dependencies", "url", "sha256",
+}
 GITHUB_HOSTS = {"github.com", "release-assets.githubusercontent.com", "objects.githubusercontent.com"}
 
 
@@ -75,11 +77,12 @@ def validate(entry):
             ):
                 raise ValueError(f"Invalid detection markers for {field}")
     targets = entry["platforms"]
-    if targets != ["all"]:
-        if not isinstance(targets, list) or not targets or not all(
-            isinstance(target, str) and target in TARGETS for target in targets
-        ) or len(set(targets)) != len(targets):
-            raise ValueError("Invalid platforms")
+    if targets != ["all"] and (
+        not isinstance(targets, list) or not targets
+        or not all(isinstance(target, str) and target in TARGETS for target in targets)
+        or len(set(targets)) != len(targets)
+    ):
+        raise ValueError("Invalid platforms")
     deps = entry["dependencies"]
     if not isinstance(deps, dict) or not all(
         matches(key, ID) and matches(version, SEMVER) for key, version in deps.items()
@@ -105,7 +108,7 @@ class GitHubRedirect(HTTPRedirectHandler):
 
 
 def verify_asset(entry):
-    request = Request(entry["url"], headers={"User-Agent": "iwe-code-store"})
+    request = Request(entry["url"], headers={"User-Agent": "qiwe-code-store"})
     hasher = hashlib.sha256()
     size = 0
     with build_opener(GitHubRedirect()).open(request, timeout=30) as response:

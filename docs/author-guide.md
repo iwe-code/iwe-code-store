@@ -1,4 +1,4 @@
-# Publish a package in the IWE Code Store
+# Publish a package in the QIWE Code Store
 
 [Русский](author-guide.ru.md) · [Store overview](../README.md)
 
@@ -10,13 +10,13 @@ After publication, users can find the package in **Settings → Store**.
 
 | What you built | What to distribute | Working example |
 | --- | --- | --- |
-| Colors, fonts, icons or editor appearance | A theme JSON file with light and dark variants | [Tide](https://github.com/iwe-code/iwe-code-packages/tree/main/packages/iwe-tide) |
-| A workspace panel with buttons or actions | An executable module using the IWE module protocol | [Counter source](https://github.com/iwe-code/iwe-code-packages/tree/main/crates/counter) |
-| Completion, definitions, diagnostics or framework navigation | A language profile and, optionally, a native adapter | [Vue profile](https://github.com/iwe-code/iwe-code-packages/blob/main/packages/vue/language.json) |
-| A regular app, library, starter or example project | A normal GitHub repository or release | [Vue project opened in IWE](https://github.com/iwe-code/iwe-code-packages/tree/main/tests/projects/vue) |
+| Colors, fonts, icons or editor appearance | A theme JSON file with light and dark variants | [Tide](https://github.com/qiwe-code/qiwe-code-packages/tree/main/packages/iwe-tide) |
+| A workspace panel with buttons or actions | An executable module using the QIWE Code module protocol | [Counter source](https://github.com/qiwe-code/qiwe-code-packages/tree/main/crates/counter) |
+| Completion, definitions, diagnostics or framework navigation | A language profile and, optionally, a native adapter | [Vue profile](https://github.com/qiwe-code/qiwe-code-packages/blob/main/packages/vue/language.json) |
+| A regular app, library, starter or example project | A normal GitHub repository or release | [Vue project opened in QIWE Code](https://github.com/qiwe-code/qiwe-code-packages/tree/main/tests/projects/vue) |
 
-Share an ordinary project directly. Users clone it and open its directory in IWE.
-To expose its functionality inside IWE, package the panel or language integration separately.
+Share an ordinary project directly. Users clone it and open its directory in QIWE Code.
+To expose its functionality inside QIWE Code, package the panel or language integration separately.
 A GitHub repository alone does not provide an installable store package.
 
 The commands below use a POSIX shell. Windows users can run them in Git Bash.
@@ -25,12 +25,12 @@ The commands below use a POSIX shell. Windows users can run them in Git Bash.
 
 Choose a unique lowercase ID and a package version such as `1.0.0`.
 Keep the ID across updates. Record the minimum compatible editor version, publisher, license, and three translations.
-The official examples keep these fields together in `packages/<id>/release.json`. [Tide metadata](https://github.com/iwe-code/iwe-code-packages/blob/main/packages/iwe-tide/release.json)
+The official examples keep these fields together in `packages/<id>/release.json`. [Tide metadata](https://github.com/qiwe-code/qiwe-code-packages/blob/main/packages/iwe-tide/release.json)
 
 **Theme.** Copy Tide's `theme.json` into your repository. Set your own `id`, display `name`, dark palette and light palette.
 Keep `version: 1` in this file. It identifies the theme format. The release record carries the package version.
 Import the file in **Settings → General → Import theme**. Check both appearances.
-Publish this JSON file directly. The limit is 256 KiB. [Theme format](https://github.com/iwe-code/iwe-code/blob/main/docs/themes.md)
+Publish this JSON file directly. The limit is 256 KiB. [Theme format](https://github.com/qiwe-code/qiwe-code/blob/main/docs/themes.md)
 
 For a theme named `my-theme` at version `1.0.0`, prepare the release file in your repository:
 
@@ -61,26 +61,27 @@ A profile using an external program can have an empty manifest `entry`.
 For a bundled adapter, include `binaries/<target>/<executable>` and list each target in `entry`.
 Test with the real server, project dependencies and a small project containing a known definition.
 For Vue, open `src/App.vue` and follow `UserCard` with ⌘B on macOS or Ctrl+B on Windows and Linux.
-Document the required server versions and installation steps. [Vue fixture](https://github.com/iwe-code/iwe-code-packages/tree/main/tests/projects/vue) · [Tool versions](https://github.com/iwe-code/iwe-code-packages/blob/main/TOOLS.md) · [Archive format](https://github.com/iwe-code/iwe-code/blob/main/docs/package-store.md)
+Document the required server versions and installation steps. [Vue fixture](https://github.com/qiwe-code/qiwe-code-packages/tree/main/tests/projects/vue) · [Tool versions](https://github.com/qiwe-code/qiwe-code-packages/blob/main/TOOLS.md) · [Archive format](https://github.com/qiwe-code/qiwe-code/blob/main/docs/package-store.md)
 
 ### Reproduce the examples locally
 
-Clone the official examples with Git. Run the following commands from the repository root using Python 3.11+. [Official packages](https://github.com/iwe-code/iwe-code-packages)
+Clone the official examples with Git. Run the following commands from the repository root using Python 3.11+. [Official packages](https://github.com/qiwe-code/qiwe-code-packages)
 The native example uses Rust and an Apple Silicon Mac. Use the matching toolchain and target for other systems.
 
 ```sh
-python3 tools/package.py iwe-tide
+python3 tools/package.py qiwe-tide
 python3 tools/package.py vue --unsigned
 cargo build --workspace --release --locked
 python3 tools/assemble.py macos-aarch64 target/release
-python3 tools/package.py iwe-counter --target macos-aarch64 --unsigned
+python3 tools/package.py qiwe-counter --target macos-aarch64 --unsigned
 ```
 
-The Tide example produces `dist/iwe-tide-0.1.1.json` and `dist/iwe-tide-v0.1.1.catalog.json`.
+The packager accepts `qiwe-tide` and `qiwe-counter` as aliases for the existing package IDs.
+The Tide example produces `dist/qiwe-tide-0.1.1.json` and `dist/iwe-tide-v0.1.1.catalog.json`.
 Unsigned examples produce local `.unsigned` archives without catalog records.
-The official releases include signed archives and their catalog records. [Counter 0.1.0](https://github.com/iwe-code/iwe-code-packages/releases/tag/iwe-counter-v0.1.0) · [Vue 0.1.0](https://github.com/iwe-code/iwe-code-packages/releases/tag/vue-v0.1.0)
+The official releases include signed archives and their catalog records. [Counter 0.1.0](https://github.com/qiwe-code/qiwe-code-packages/releases/tag/iwe-counter-v0.1.0) · [Vue 0.1.0](https://github.com/qiwe-code/qiwe-code-packages/releases/tag/vue-v0.1.0)
 The reference packager uses specific executable names for Counter and the framework adapter.
-Supply your own build and packaging steps for other executable names. [Reference packager](https://github.com/iwe-code/iwe-code-packages/blob/main/tools/package.py)
+Supply your own build and packaging steps for other executable names. [Reference packager](https://github.com/qiwe-code/qiwe-code-packages/blob/main/tools/package.py)
 
 ### Package your own executable or language profile
 
@@ -91,7 +92,7 @@ Use the same archive for additional targets by adding their executable paths and
 
 ```sh
 mkdir -p dist
-tar -czf dist/my-panel-1.0.0.iwe-module.unsigned -C stage manifest.json binaries/macos-aarch64/my-panel
+tar -czf dist/my-panel-1.0.0.qiwe-module.unsigned -C stage manifest.json binaries/macos-aarch64/my-panel
 ```
 
 For a portable profile, use an empty `entry` and put the language profile in `stage/assets/language.json`.
@@ -99,30 +100,32 @@ The signer will add the payload digests and signature.
 
 ```sh
 mkdir -p dist
-tar -czf dist/my-language-1.0.0.iwe-language.unsigned -C stage manifest.json assets/language.json
+tar -czf dist/my-language-1.0.0.qiwe-language.unsigned -C stage manifest.json assets/language.json
 ```
 
-## Obtain the IWE signature
+## Obtain the QIWE Code signature
 
-Every module and language package needs a trusted IWE Ed25519 signature, including profiles without executables.
+Every module and language package needs a trusted QIWE Code Ed25519 signature, including profiles without executables.
 Request maintainer review with your source commit, build instructions, declared permissions, targets and candidate archive.
-You can start the discussion in the store repository. Only the maintainer needs the signing credential. [Store issues](https://github.com/iwe-code/iwe-code-store/issues)
+You can start the discussion in the store repository. Only the maintainer needs the signing credential. [Store issues](https://github.com/qiwe-code/qiwe-code-store/issues)
 
-The maintainer runs the signer from IWE 1.6.8 or later in the protected signing environment.
-Here, `../iwe` contains the editor checkout for the reviewed release tag.
+The maintainer runs the signer from editor release v1.6.8 or a later reviewed version in the protected signing environment.
+Here, `../qiwe` contains the editor checkout for the reviewed release tag.
 Set `minAppVersion` to `1.6.8` or later in new signed packages and their catalog records.
 For example, this command takes an author-built Counter archive and writes a separate signed asset:
 
 ```sh
-python3 ../iwe/.github/scripts/sign-module.py dist/iwe-counter-0.1.0.iwe-module.unsigned \
-  --out dist/iwe-counter-0.1.0.iwe-module
+python3 ../qiwe/.github/scripts/sign-module.py dist/qiwe-counter-0.1.0.qiwe-module.unsigned \
+  --out dist/qiwe-counter-0.1.0.qiwe-module
 ```
 
-The signer reads `IWE_MODULE_SIGNING_KEY` and checks its public key against `assets/module-release-public-key.bin`.
-It writes the signature to `manifest.sig`. IWE also retains `assets/module-public-key.bin` for packages signed with its previous key.
+The v1.6.8 signer reads `IWE_MODULE_SIGNING_KEY` and checks its public key against `assets/module-release-public-key.bin`.
+It writes the signature to `manifest.sig`. QIWE Code also retains `assets/module-public-key.bin` for packages signed with its previous key.
 It signs the manifest, including SHA-256 digests of the payload files. Language archives use the same signer.
 For official packages, the protected workflow builds the signed asset and its record together.
-Download verification keys from the editor release you trust. [IWE 1.6.8 public key](https://github.com/iwe-code/iwe-code/blob/v1.6.8/assets/module-release-public-key.bin) · [IWE 1.6.8 signer](https://github.com/iwe-code/iwe-code/blob/v1.6.8/.github/scripts/sign-module.py) · [Official workflow](https://github.com/iwe-code/iwe-code-packages/blob/main/.github/workflows/packages.yml)
+Download verification keys from the editor release you trust. [v1.6.8 public key](https://github.com/qiwe-code/qiwe-code/blob/v1.6.8/assets/module-release-public-key.bin) · [v1.6.8 signer](https://github.com/qiwe-code/qiwe-code/blob/v1.6.8/.github/scripts/sign-module.py) · [Official workflow](https://github.com/qiwe-code/qiwe-code-packages/blob/main/.github/workflows/packages.yml)
+
+Open **Settings → Modules → Install from file** and select the signed archive.
 
 ## Publish a versioned GitHub Release
 
@@ -142,7 +145,8 @@ gh release create "$TAG" "$ASSET" --repo "$REPOSITORY" --verify-tag \
   --title "$PACKAGE_ID $VERSION" --generate-notes
 ```
 
-Choose `.json`, `.iwe-module` or `.iwe-language` for the asset.
+Use `.json`, `.qiwe-module` or `.qiwe-language` for assets in the shared catalog.
+Existing editor versions validate every catalog URL before displaying packages.
 Calculate the digest **after signing** using the final release bytes.
 To check the public copy, download the asset into a new directory and compare it:
 
@@ -182,7 +186,7 @@ PY
 | `id`, `kind` | A unique ID starting with a lowercase letter, followed by lowercase letters, digits or hyphens. Maximum 64 characters. Choose `theme`, `module` or `language`. |
 | `name`, `description` | Each field contains `en`, `ru` and `es` text. |
 | `author`, `license`, `source` | Publisher, distribution license, and the public HTTPS GitHub repository owning the release. |
-| `version`, `minAppVersion` | Exact semantic versions for the package and the earliest compatible IWE, respectively. |
+| `version`, `minAppVersion` | Exact semantic versions for the package and the earliest compatible QIWE Code, respectively. |
 | `url`, `sha256` | Tagged asset URL under the source repository and 64 lowercase hexadecimal characters. |
 | `platforms` | Use `["all"]` for portable files. Otherwise list the targets actually supported by this asset. |
 | `dependencies` | Use `{}` or map store package IDs to exact versions. Vue's record requires `{"typescript":"0.1.0"}`. |
@@ -192,7 +196,7 @@ Store dependencies and external tools are separate. The Vue store dependency ins
 Users still need the compatible Vue server and project libraries.
 Every store dependency must support all platforms listed by its dependent.
 The validator rejects missing dependencies, version conflicts, cycles and duplicate IDs.
-List target names from the validator. [Vue metadata](https://github.com/iwe-code/iwe-code-packages/blob/main/packages/vue/release.json) · [Validator](../scripts/catalog.py) · [Published Tide record](../entries/iwe-tide.json)
+List target names from the validator. [Vue metadata](https://github.com/qiwe-code/qiwe-code-packages/blob/main/packages/vue/release.json) · [Validator](../scripts/catalog.py) · [Published Tide record](../entries/iwe-tide.json)
 
 ## Validate and submit the pull request
 
@@ -209,14 +213,14 @@ python3 scripts/catalog.py --verify-assets
 git add "entries/$PACKAGE_ID.json"
 git commit -m "Publish $PACKAGE_ID $VERSION"
 git push -u origin HEAD
-gh pr create --repo iwe-code/iwe-code-store --base main --web
+gh pr create --repo qiwe-code/qiwe-code-store --base main --web
 ```
 
 Set the variables again if you open a new shell. Include the release URL, supported systems and test results in the PR.
 The online check downloads all referenced assets and verifies their sizes and hashes.
-IWE also checks the signature during installation. Test the exact release file with a compatible editor.
+QIWE Code also checks the signature during installation. Test the exact release file with a compatible editor.
 After merge, the Catalog workflow validates the records and deploys GitHub Pages.
-Refresh **Settings → Store**, install the package, and check its behavior. [Catalog workflow](https://github.com/iwe-code/iwe-code-store/actions/workflows/catalog.yml) · [Public catalog](https://iwe-code.github.io/iwe-code-store/catalog.json)
+Refresh **Settings → Store**, install the package, and check its behavior. [Catalog workflow](https://github.com/qiwe-code/qiwe-code-store/actions/workflows/catalog.yml) · [Public catalog](https://qiwe-code.github.io/qiwe-code-store/catalog.json)
 
 ## Update a published package
 
@@ -224,4 +228,4 @@ Keep the package ID. Increase its version and update the profile or manifest whe
 Publish a new tagged release with the new asset. Recalculate its SHA-256 digest.
 Replace the same `entries/<id>.json` and update any records pinning the old dependency version in the same PR.
 Declare the minimum editor version and supported targets for the new release. Keep previous release files available.
-After catalog deployment, verify **Update** from the previous installed version. [Tide update](https://github.com/iwe-code/iwe-code-store/commit/dd63003)
+After catalog deployment, verify **Update** from the previous installed version. [Tide update](https://github.com/qiwe-code/qiwe-code-store/commit/dd63003)

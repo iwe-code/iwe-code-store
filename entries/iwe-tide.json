@@ -13,13 +13,13 @@
   },
   "version": "0.1.1",
   "license": "Apache-2.0",
-  "author": "IWE Code",
+  "author": "QIWE Code",
   "minAppVersion": "1.6.7",
   "dependencies": {},
   "platforms": [
     "all"
   ],
-  "source": "https://github.com/iwe-code/iwe-code-packages",
-  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/iwe-tide-v0.1.1/iwe-tide-0.1.1.json",
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/iwe-tide-v0.1.1/qiwe-tide-0.1.1.json",
   "sha256": "6c1df28b576fb088c39bfb9af2eaea09a8bbc0b922054277edbf646609619682"
 }

@@ -13,7 +13,7 @@
   },
   "version": "0.1.0",
   "license": "Apache-2.0",
-  "author": "IWE Code",
+  "author": "QIWE Code",
   "minAppVersion": "1.6.8",
   "dependencies": {
     "typescript": "0.1.0"
@@ -32,7 +32,7 @@
   "platforms": [
     "all"
   ],
-  "source": "https://github.com/iwe-code/iwe-code-packages",
-  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/svelte-v0.1.0/svelte-0.1.0.iwe-language",
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/svelte-v0.1.0/svelte-0.1.0.qiwe-language",
   "sha256": "05d89425bbf252b826928c1697eb42d3609ec68baa716b38146c36a2455cca8c"
 }

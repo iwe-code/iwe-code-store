@@ -13,7 +13,7 @@
   },
   "version": "0.1.0",
   "license": "Apache-2.0",
-  "author": "IWE Code",
+  "author": "QIWE Code",
   "minAppVersion": "1.6.8",
   "dependencies": {},
   "detect": {
@@ -31,7 +31,7 @@
   "platforms": [
     "all"
   ],
-  "source": "https://github.com/iwe-code/iwe-code-packages",
-  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/go-v0.1.0/go-0.1.0.iwe-language",
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/go-v0.1.0/go-0.1.0.qiwe-language",
   "sha256": "f5ecc02e5373ff041da10930fb37251296baad7727a4114e244134c09ef5fd96"
 }

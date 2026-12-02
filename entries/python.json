@@ -13,7 +13,7 @@
   },
   "version": "0.1.0",
   "license": "Apache-2.0",
-  "author": "IWE Code",
+  "author": "QIWE Code",
   "minAppVersion": "1.6.8",
   "dependencies": {},
   "detect": {
@@ -32,7 +32,7 @@
   "platforms": [
     "all"
   ],
-  "source": "https://github.com/iwe-code/iwe-code-packages",
-  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/python-v0.1.0/python-0.1.0.iwe-language",
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/python-v0.1.0/python-0.1.0.qiwe-language",
   "sha256": "dc89be07de5b07e730641c07200f32ba9ddaeace9b51070c8a88b2368fa6caef"
 }

@@ -1,9 +1,9 @@
 import hashlib
 import io
 import json
+import unittest
 from pathlib import Path
 from tempfile import TemporaryDirectory
-import unittest
 from unittest.mock import patch
 
 import catalog
@@ -58,6 +58,16 @@ class CatalogTests(unittest.TestCase):
                 catalog.validate(dict(base, **changes))
         with self.assertRaises(ValueError):
             json.loads('{"id":"one","id":"two"}', object_pairs_hook=catalog.object_fields)
+
+    def test_canonical_catalog_requires_current_file_extensions(self):
+        for kind in ("language", "module"):
+            entry = record(kind=kind)
+            base = entry["source"] + "/releases/download/v1.0.0/ocean."
+            entry["url"] = base + "qiwe-" + kind
+            catalog.validate(entry)
+            entry["url"] = base + "iwe-" + kind
+            with self.assertRaisesRegex(ValueError, "asset format"):
+                catalog.validate(entry)
 
     def test_wrong_file_never_replaces_previous_catalog(self):
         with TemporaryDirectory() as directory:

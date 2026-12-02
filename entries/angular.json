@@ -13,7 +13,7 @@
   },
   "version": "0.1.0",
   "license": "Apache-2.0",
-  "author": "IWE Code",
+  "author": "QIWE Code",
   "minAppVersion": "1.6.8",
   "dependencies": {
     "typescript": "0.1.0"
@@ -33,7 +33,7 @@
   "platforms": [
     "all"
   ],
-  "source": "https://github.com/iwe-code/iwe-code-packages",
-  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/angular-v0.1.0/angular-0.1.0.iwe-language",
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/angular-v0.1.0/angular-0.1.0.qiwe-language",
   "sha256": "15e5809e98fbcb49ab160ceabcfc571637abc51dbab02736c7b05e7948007bd2"
 }

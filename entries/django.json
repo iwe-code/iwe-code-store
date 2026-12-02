@@ -13,7 +13,7 @@
   },
   "version": "0.1.0",
   "license": "Apache-2.0",
-  "author": "IWE Code",
+  "author": "QIWE Code",
   "minAppVersion": "1.6.8",
   "dependencies": {
     "python": "0.1.0"
@@ -35,7 +35,7 @@
     "windows-x86",
     "windows-x86_64"
   ],
-  "source": "https://github.com/iwe-code/iwe-code-packages",
-  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/django-v0.1.0/django-0.1.0.iwe-language",
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/django-v0.1.0/django-0.1.0.qiwe-language",
   "sha256": "409ada2821c0e57d5eda495b65a7480532bec9b23c39074d4d64f123ef7a56b8"
 }

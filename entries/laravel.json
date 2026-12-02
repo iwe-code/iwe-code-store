@@ -13,7 +13,7 @@
   },
   "version": "0.1.0",
   "license": "Apache-2.0",
-  "author": "IWE Code",
+  "author": "QIWE Code",
   "minAppVersion": "1.6.8",
   "dependencies": {
     "php": "0.1.0"
@@ -34,7 +34,7 @@
     "windows-x86",
     "windows-x86_64"
   ],
-  "source": "https://github.com/iwe-code/iwe-code-packages",
-  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/laravel-v0.1.0/laravel-0.1.0.iwe-language",
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/laravel-v0.1.0/laravel-0.1.0.qiwe-language",
   "sha256": "d6d12ee7a41b316c5f7a87629b18643c3b2300e5af2893cbdb02c468de5d2271"
 }
