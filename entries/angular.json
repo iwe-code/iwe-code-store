@@ -1,0 +1,39 @@
+{
+  "id": "angular",
+  "kind": "language",
+  "name": {
+    "en": "Angular",
+    "ru": "Angular",
+    "es": "Angular"
+  },
+  "description": {
+    "en": "Navigate external and inline Angular templates.",
+    "ru": "Переходите к определениям из файлов и встроенных шаблонов Angular.",
+    "es": "Navega desde plantillas Angular externas e integradas."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "IWE Code",
+  "minAppVersion": "1.6.8",
+  "dependencies": {
+    "typescript": "0.1.0"
+  },
+  "detect": {
+    "rootFiles": [
+      "package.json"
+    ],
+    "requiresPackages": [
+      "@angular/core"
+    ],
+    "extensions": [
+      "ts",
+      "html"
+    ]
+  },
+  "platforms": [
+    "all"
+  ],
+  "source": "https://github.com/iwe-code/iwe-code-packages",
+  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/angular-v0.1.0/angular-0.1.0.iwe-language",
+  "sha256": "15e5809e98fbcb49ab160ceabcfc571637abc51dbab02736c7b05e7948007bd2"
+}

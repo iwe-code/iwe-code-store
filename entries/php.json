@@ -1,0 +1,34 @@
+{
+  "id": "php",
+  "kind": "language",
+  "name": {
+    "en": "PHP",
+    "ru": "PHP",
+    "es": "PHP"
+  },
+  "description": {
+    "en": "Navigate PHP classes and Composer dependencies.",
+    "ru": "Переходите к классам PHP и зависимостям Composer.",
+    "es": "Navega por las clases PHP y las dependencias de Composer."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "IWE Code",
+  "minAppVersion": "1.6.8",
+  "dependencies": {},
+  "detect": {
+    "rootFiles": [
+      "composer.json"
+    ],
+    "extensions": [
+      "php",
+      "phtml"
+    ]
+  },
+  "platforms": [
+    "all"
+  ],
+  "source": "https://github.com/iwe-code/iwe-code-packages",
+  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/php-v0.1.0/php-0.1.0.iwe-language",
+  "sha256": "f80d4579eb974b915924733ec7cd1094240a3f5bd81e9a1b542bf68b532c808c"
+}

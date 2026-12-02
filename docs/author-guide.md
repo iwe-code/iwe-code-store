@@ -78,6 +78,7 @@ python3 tools/package.py iwe-counter --target macos-aarch64 --unsigned
 
 The Tide example produces `dist/iwe-tide-0.1.1.json` and `dist/iwe-tide-v0.1.1.catalog.json`.
 Unsigned examples produce local `.unsigned` archives without catalog records.
+The official releases include signed archives and their catalog records. [Counter 0.1.0](https://github.com/iwe-code/iwe-code-packages/releases/tag/iwe-counter-v0.1.0) · [Vue 0.1.0](https://github.com/iwe-code/iwe-code-packages/releases/tag/vue-v0.1.0)
 The reference packager uses specific executable names for Counter and the framework adapter.
 Supply your own build and packaging steps for other executable names. [Reference packager](https://github.com/iwe-code/iwe-code-packages/blob/main/tools/package.py)
 
@@ -107,7 +108,9 @@ Every module and language package needs a trusted IWE Ed25519 signature, includi
 Request maintainer review with your source commit, build instructions, declared permissions, targets and candidate archive.
 You can start the discussion in the store repository. Only the maintainer needs the signing credential. [Store issues](https://github.com/iwe-code/iwe-code-store/issues)
 
-The maintainer runs the reviewed IWE signer in the protected signing environment. Here, `../iwe` contains the reviewed editor checkout.
+The maintainer runs the signer from IWE 1.6.8 or later in the protected signing environment.
+Here, `../iwe` contains the editor checkout for the reviewed release tag.
+Set `minAppVersion` to `1.6.8` or later in new signed packages and their catalog records.
 For example, this command takes an author-built Counter archive and writes a separate signed asset:
 
 ```sh
@@ -115,9 +118,11 @@ python3 ../iwe/.github/scripts/sign-module.py dist/iwe-counter-0.1.0.iwe-module.
   --out dist/iwe-counter-0.1.0.iwe-module
 ```
 
-The signer reads `IWE_MODULE_SIGNING_KEY`, checks its public key against IWE, and writes `manifest.sig`.
+The signer reads `IWE_MODULE_SIGNING_KEY` and checks its public key against `assets/module-release-public-key.bin`.
+It writes the signature to `manifest.sig`. IWE also retains `assets/module-public-key.bin` for packages signed with its previous key.
 It signs the manifest, including SHA-256 digests of the payload files. Language archives use the same signer.
-For official packages, the protected workflow builds the signed asset and its record together. [Signer](https://github.com/iwe-code/iwe-code/blob/main/.github/scripts/sign-module.py) · [Official workflow](https://github.com/iwe-code/iwe-code-packages/blob/main/.github/workflows/packages.yml)
+For official packages, the protected workflow builds the signed asset and its record together.
+Download verification keys from the editor release you trust. [IWE 1.6.8 public key](https://github.com/iwe-code/iwe-code/blob/v1.6.8/assets/module-release-public-key.bin) · [IWE 1.6.8 signer](https://github.com/iwe-code/iwe-code/blob/v1.6.8/.github/scripts/sign-module.py) · [Official workflow](https://github.com/iwe-code/iwe-code-packages/blob/main/.github/workflows/packages.yml)
 
 ## Publish a versioned GitHub Release
 

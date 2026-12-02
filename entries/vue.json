@@ -1,0 +1,38 @@
+{
+  "id": "vue",
+  "kind": "language",
+  "name": {
+    "en": "Vue",
+    "ru": "Vue",
+    "es": "Vue"
+  },
+  "description": {
+    "en": "Navigate Vue templates and complete component properties.",
+    "ru": "Переходите к компонентам и дополняйте свойства в шаблонах Vue.",
+    "es": "Navega por plantillas Vue y completa propiedades de componentes."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "IWE Code",
+  "minAppVersion": "1.6.8",
+  "dependencies": {
+    "typescript": "0.1.0"
+  },
+  "detect": {
+    "rootFiles": [
+      "package.json"
+    ],
+    "requiresPackages": [
+      "vue"
+    ],
+    "extensions": [
+      "vue"
+    ]
+  },
+  "platforms": [
+    "all"
+  ],
+  "source": "https://github.com/iwe-code/iwe-code-packages",
+  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/vue-v0.1.0/vue-0.1.0.iwe-language",
+  "sha256": "6d8cec9d9bcaacfd34b1eff2d19ee35d6265f222352207af3111eea33b156151"
+}
