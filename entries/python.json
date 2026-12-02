@@ -1,0 +1,38 @@
+{
+  "id": "python",
+  "kind": "language",
+  "name": {
+    "en": "Python",
+    "ru": "Python",
+    "es": "Python"
+  },
+  "description": {
+    "en": "Complete Python code using the project interpreter.",
+    "ru": "Дополняйте код Python с учётом окружения проекта.",
+    "es": "Completa código Python con el intérprete del proyecto."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "IWE Code",
+  "minAppVersion": "1.6.8",
+  "dependencies": {},
+  "detect": {
+    "rootFiles": [
+      "pyproject.toml",
+      "pyrightconfig.json",
+      "setup.py",
+      "requirements.txt",
+      "manage.py"
+    ],
+    "extensions": [
+      "py",
+      "pyi"
+    ]
+  },
+  "platforms": [
+    "all"
+  ],
+  "source": "https://github.com/iwe-code/iwe-code-packages",
+  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/python-v0.1.0/python-0.1.0.iwe-language",
+  "sha256": "dc89be07de5b07e730641c07200f32ba9ddaeace9b51070c8a88b2368fa6caef"
+}

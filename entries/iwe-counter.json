@@ -1,0 +1,30 @@
+{
+  "id": "iwe-counter",
+  "kind": "module",
+  "name": {
+    "en": "Counter",
+    "ru": "Счётчик",
+    "es": "Contador"
+  },
+  "description": {
+    "en": "Count button presses in the workspace panel.",
+    "ru": "Считайте нажатия кнопки на панели проекта.",
+    "es": "Cuenta las pulsaciones de un botón en el panel."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "IWE Code",
+  "minAppVersion": "1.6.8",
+  "dependencies": {},
+  "platforms": [
+    "linux-x86",
+    "linux-x86_64",
+    "macos-aarch64",
+    "macos-x86_64",
+    "windows-x86",
+    "windows-x86_64"
+  ],
+  "source": "https://github.com/iwe-code/iwe-code-packages",
+  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/iwe-counter-v0.1.0/iwe-counter-0.1.0.iwe-module",
+  "sha256": "e8bc1a9346ffa0f06446c67703db70301dde38d4da0b2bfb030b9f5324873194"
+}

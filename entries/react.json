@@ -1,0 +1,39 @@
+{
+  "id": "react",
+  "kind": "language",
+  "name": {
+    "en": "React",
+    "ru": "React",
+    "es": "React"
+  },
+  "description": {
+    "en": "Use the TypeScript service in React components.",
+    "ru": "Используйте TypeScript для работы с компонентами React.",
+    "es": "Utiliza TypeScript en componentes React."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "IWE Code",
+  "minAppVersion": "1.6.8",
+  "dependencies": {
+    "typescript": "0.1.0"
+  },
+  "detect": {
+    "rootFiles": [
+      "package.json"
+    ],
+    "requiresPackages": [
+      "react"
+    ],
+    "extensions": [
+      "jsx",
+      "tsx"
+    ]
+  },
+  "platforms": [
+    "all"
+  ],
+  "source": "https://github.com/iwe-code/iwe-code-packages",
+  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/react-v0.1.0/react-0.1.0.iwe-language",
+  "sha256": "6df3a8b593335ecddb9f2454fc2cf3791f1d5f2d8839d78c4b126611b6b27c5f"
+}

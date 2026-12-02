@@ -78,6 +78,7 @@ python3 tools/package.py iwe-counter --target macos-aarch64 --unsigned
 
 Для «Прилива» команда создаст `dist/iwe-tide-0.1.1.json` и `dist/iwe-tide-v0.1.1.catalog.json`.
 Для локальной разработки команда с `--unsigned` создаст архивы `.unsigned` без записей каталога.
+Официальные выпуски содержат подписанные архивы и записи каталога. [Счётчик 0.1.0](https://github.com/iwe-code/iwe-code-packages/releases/tag/iwe-counter-v0.1.0) · [Vue 0.1.0](https://github.com/iwe-code/iwe-code-packages/releases/tag/vue-v0.1.0)
 Сборщик примеров использует конкретные имена программ для счётчика и адаптера фреймворков.
 Если у вашей программы другое имя, настройте сборку и упаковку в своём репозитории. [Сборщик примеров](https://github.com/iwe-code/iwe-code-packages/blob/main/tools/package.py)
 
@@ -107,7 +108,9 @@ tar -czf dist/my-language-1.0.0.iwe-language.unsigned -C stage manifest.json ass
 Передайте сопровождающим ссылку на коммит, команды сборки, разрешения, платформы и архив для проверки.
 Обсуждение можно начать в репозитории магазина. Ключ подписи требуется только сопровождающему. [Обсуждение с сопровождающими](https://github.com/iwe-code/iwe-code-store/issues)
 
-Сопровождающий запускает проверенный скрипт IWE в защищённой среде подписи. В примере `../iwe` содержит проверенную копию редактора.
+Сопровождающий запускает скрипт IWE версии 1.6.8 или новее в защищённой среде подписи.
+В примере `../iwe` содержит исходники редактора с проверенным тегом версии.
+В новых подписанных пакетах и записях каталога укажите `minAppVersion` со значением `1.6.8` или выше.
 Например, эта команда создаёт отдельный подписанный файл из архива счётчика.
 
 ```sh
@@ -115,9 +118,11 @@ python3 ../iwe/.github/scripts/sign-module.py dist/iwe-counter-0.1.0.iwe-module.
   --out dist/iwe-counter-0.1.0.iwe-module
 ```
 
-Скрипт читает `IWE_MODULE_SIGNING_KEY`, сверяет открытый ключ с ключом IWE и записывает `manifest.sig`.
+Скрипт читает `IWE_MODULE_SIGNING_KEY` и сверяет открытый ключ с `assets/module-release-public-key.bin`.
+Скрипт записывает подпись в `manifest.sig`. IWE сохраняет `assets/module-public-key.bin` для пакетов с прежней подписью.
 Он подписывает манифест, включая хеши SHA-256 файлов внутри архива. Для языковых пакетов используется тот же скрипт.
-Для официальных пакетов защищённый процесс готовит подписанный архив и запись каталога вместе. [Скрипт подписи](https://github.com/iwe-code/iwe-code/blob/main/.github/scripts/sign-module.py) · [Процесс выпуска](https://github.com/iwe-code/iwe-code-packages/blob/main/.github/workflows/packages.yml)
+Для официальных пакетов защищённый процесс готовит подписанный архив и запись каталога вместе.
+Для проверки берите открытый ключ из доверенного выпуска редактора. [Открытый ключ IWE 1.6.8](https://github.com/iwe-code/iwe-code/blob/v1.6.8/assets/module-release-public-key.bin) · [Скрипт подписи IWE 1.6.8](https://github.com/iwe-code/iwe-code/blob/v1.6.8/.github/scripts/sign-module.py) · [Процесс выпуска](https://github.com/iwe-code/iwe-code-packages/blob/main/.github/workflows/packages.yml)
 
 ## Создайте выпуск GitHub с тегом версии
 

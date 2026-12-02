@@ -11,7 +11,7 @@ Choose [English](docs/author-guide.md) or [Русский](docs/author-guide.ru.
 
 1. Choose a stable package ID and an exact semantic version.
 2. Build your release file. Themes use JSON. Modules use `.iwe-module`. Language packages use `.iwe-language`.
-3. Obtain an IWE maintainer signature for executable packages before publishing their release files.
+3. Obtain an IWE maintainer signature for every module and language package before publishing its release file.
 4. Attach the final file to a versioned GitHub release and calculate its SHA-256 digest.
 5. Add `entries/<id>.json` and open a pull request. Use the record format below.
 6. Run `python3 -m unittest discover -s scripts -v` and `python3 scripts/catalog.py --verify-assets` with Python 3.11 or newer.

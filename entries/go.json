@@ -1,0 +1,37 @@
+{
+  "id": "go",
+  "kind": "language",
+  "name": {
+    "en": "Go",
+    "ru": "Go",
+    "es": "Go"
+  },
+  "description": {
+    "en": "Navigate Go packages and Go templates with gopls.",
+    "ru": "Переходите между пакетами Go и шаблонами с помощью gopls.",
+    "es": "Navega por paquetes y plantillas de Go con gopls."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "IWE Code",
+  "minAppVersion": "1.6.8",
+  "dependencies": {},
+  "detect": {
+    "rootFiles": [
+      "go.mod",
+      "go.work"
+    ],
+    "extensions": [
+      "go",
+      "tmpl",
+      "gotmpl",
+      "gohtml"
+    ]
+  },
+  "platforms": [
+    "all"
+  ],
+  "source": "https://github.com/iwe-code/iwe-code-packages",
+  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/go-v0.1.0/go-0.1.0.iwe-language",
+  "sha256": "f5ecc02e5373ff041da10930fb37251296baad7727a4114e244134c09ef5fd96"
+}

@@ -1,0 +1,40 @@
+{
+  "id": "laravel",
+  "kind": "language",
+  "name": {
+    "en": "Laravel",
+    "ru": "Laravel",
+    "es": "Laravel"
+  },
+  "description": {
+    "en": "Open Blade templates and named routes.",
+    "ru": "Открывайте шаблоны Blade и именованные маршруты.",
+    "es": "Abre plantillas Blade y rutas con nombre."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "IWE Code",
+  "minAppVersion": "1.6.8",
+  "dependencies": {
+    "php": "0.1.0"
+  },
+  "detect": {
+    "rootFiles": [
+      "artisan"
+    ],
+    "extensions": [
+      "php"
+    ]
+  },
+  "platforms": [
+    "linux-x86",
+    "linux-x86_64",
+    "macos-aarch64",
+    "macos-x86_64",
+    "windows-x86",
+    "windows-x86_64"
+  ],
+  "source": "https://github.com/iwe-code/iwe-code-packages",
+  "url": "https://github.com/iwe-code/iwe-code-packages/releases/download/laravel-v0.1.0/laravel-0.1.0.iwe-language",
+  "sha256": "d6d12ee7a41b316c5f7a87629b18643c3b2300e5af2893cbdb02c468de5d2271"
+}
