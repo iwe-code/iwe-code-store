@@ -6,6 +6,9 @@ The application reads `catalog.json` from this repository's GitHub Pages site.
 
 ## Publish a package
 
+Follow the author guide to build a theme, module, or language package and submit its release to the store.
+Choose [English](docs/author-guide.md) or [Русский](docs/author-guide.ru.md).
+
 1. Choose a stable package ID and an exact semantic version.
 2. Build your release file. Themes use JSON. Modules use `.iwe-module`. Language packages use `.iwe-language`.
 3. Obtain an IWE maintainer signature for executable packages before publishing their release files.
