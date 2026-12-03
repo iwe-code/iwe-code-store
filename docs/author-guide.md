@@ -51,7 +51,7 @@ Set `api: 1`, the ID, package version and minimum editor version in the manifest
 Include translated names and descriptions, panel placement and permissions.
 Its `entry` object maps each target to its executable filename. Use the `.exe` filename on Windows.
 Declare the permissions the module uses. Test its panel actions, disable it, enable it again, then remove it.
-Use the module guide for the full manifest and protocol messages. [Module development guide](https://iwe-code.ru/docs/module-development/)
+Use the module guide for the full manifest and protocol messages. [Module development guide](https://qiwe-code.ru/docs/module-development/)
 
 **Language package.** Start with a profile for an external language server or add a native adapter.
 The signed archive contains `manifest.json` and `assets/language.json`.
