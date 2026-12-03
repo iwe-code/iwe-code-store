@@ -1,0 +1,35 @@
+{
+  "id": "css",
+  "kind": "language",
+  "name": {
+    "en": "CSS",
+    "ru": "CSS",
+    "es": "CSS"
+  },
+  "description": {
+    "en": "Complete properties and navigate declarations in CSS files.",
+    "ru": "Дополняйте свойства и переходите к объявлениям в файлах CSS.",
+    "es": "Completa propiedades y abre declaraciones en archivos CSS."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "QIWE Code",
+  "minAppVersion": "1.6.11",
+  "dependencies": {},
+  "detect": {
+    "extensions": [
+      "css"
+    ]
+  },
+  "platforms": [
+    "linux-x86",
+    "linux-x86_64",
+    "macos-aarch64",
+    "macos-x86_64",
+    "windows-x86",
+    "windows-x86_64"
+  ],
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/css-v0.1.0/css-0.1.0.qiwe-language",
+  "sha256": "546d4e7a4789f94352bd2b3fb225d0d1165d4b380fd27938ec0bb4d1d052054d"
+}

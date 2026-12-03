@@ -7,11 +7,11 @@
     "es": "Next.js"
   },
   "description": {
-    "en": "Open App Router pages from literal Link destinations.",
-    "ru": "Открывайте страницы App Router по явно указанному пути в Link.",
-    "es": "Abre páginas de App Router desde rutas literales en Link."
+    "en": "Open App Router and Pages Router pages from literal Link destinations.",
+    "ru": "Переходите из Link к страницам App Router и Pages Router по указанному пути.",
+    "es": "Abre páginas de App Router y Pages Router desde rutas literales en Link."
   },
-  "version": "0.1.0",
+  "version": "0.2.0",
   "license": "Apache-2.0",
   "author": "QIWE Code",
   "minAppVersion": "1.6.8",
@@ -39,6 +39,6 @@
     "windows-x86_64"
   ],
   "source": "https://github.com/qiwe-code/qiwe-code-packages",
-  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/next-v0.1.0/next-0.1.0.qiwe-language",
-  "sha256": "a15ac820d1a594b8a43d584166bb4c901437257e53f3290f30270fd846042f68"
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/next-v0.2.0/next-0.2.0.qiwe-language",
+  "sha256": "fae3c52a92244581d0161fe854e22f6666c56842d9f0a7d92dbe51a03ad50a2b"
 }

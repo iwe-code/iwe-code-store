@@ -1,0 +1,42 @@
+{
+  "id": "postcss",
+  "kind": "language",
+  "name": {
+    "en": "PostCSS",
+    "ru": "PostCSS",
+    "es": "PostCSS"
+  },
+  "description": {
+    "en": "Edit PostCSS stylesheets and configured plugin directives.",
+    "ru": "Редактируйте файлы PostCSS и директивы подключённых плагинов.",
+    "es": "Edita hojas PostCSS y directivas de los complementos configurados."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "QIWE Code",
+  "minAppVersion": "1.6.11",
+  "dependencies": {},
+  "detect": {
+    "extensions": [
+      "pcss",
+      "postcss",
+      "css"
+    ],
+    "rootFiles": [
+      "postcss.config.js",
+      "postcss.config.cjs",
+      "postcss.config.mjs",
+      "postcss.config.ts",
+      ".postcssrc",
+      ".postcssrc.json",
+      ".postcssrc.js",
+      ".postcssrc.cjs"
+    ]
+  },
+  "platforms": [
+    "all"
+  ],
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/postcss-v0.1.0/postcss-0.1.0.qiwe-language",
+  "sha256": "b88f0e6a270048f2488539c69386bb84bb636764384f21f45d45aa6f8eb8d63b"
+}
