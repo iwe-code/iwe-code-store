@@ -1,0 +1,41 @@
+{
+  "id": "phpactor",
+  "kind": "language",
+  "name": {
+    "en": "Phpactor",
+    "ru": "Phpactor",
+    "es": "Phpactor"
+  },
+  "description": {
+    "en": "Rename PHP members and find implementations with Phpactor.",
+    "ru": "Переименовывайте методы PHP и находите реализации через Phpactor.",
+    "es": "Cambia nombres de métodos PHP y encuentra implementaciones con Phpactor."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "QIWE Code",
+  "minAppVersion": "1.7.0-rc.1",
+  "dependencies": {
+    "php": "0.1.1"
+  },
+  "detect": {
+    "rootFiles": [
+      "composer.json"
+    ],
+    "extensions": [
+      "php",
+      "phtml"
+    ]
+  },
+  "platforms": [
+    "linux-x86",
+    "linux-x86_64",
+    "macos-aarch64",
+    "macos-x86_64",
+    "windows-x86",
+    "windows-x86_64"
+  ],
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/phpactor-v0.1.0/phpactor-0.1.0.qiwe-language",
+  "sha256": "58d3843c3b9c2c41145f4d7ebe912effa767cff242d1317e466f905b9f273aaa"
+}

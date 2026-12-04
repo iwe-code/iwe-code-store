@@ -11,12 +11,12 @@
     "ru": "Переходите между CSS Modules и стилями компонентов.",
     "es": "Navega entre CSS Modules y los estilos de los componentes."
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "Apache-2.0",
   "author": "QIWE Code",
   "minAppVersion": "1.6.11",
   "dependencies": {
-    "typescript": "0.1.0"
+    "typescript": "0.1.1"
   },
   "detect": {
     "extensions": [
@@ -32,9 +32,14 @@
     ]
   },
   "platforms": [
-    "all"
+    "linux-x86",
+    "linux-x86_64",
+    "macos-aarch64",
+    "macos-x86_64",
+    "windows-x86",
+    "windows-x86_64"
   ],
   "source": "https://github.com/qiwe-code/qiwe-code-packages",
-  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/css-modules-v0.1.0/css-modules-0.1.0.qiwe-language",
-  "sha256": "9ee40399e3f27fe0cbb391b0ae8f97c161184c6c0fcbb5f3693a0ef51ce6ad34"
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/css-modules-v0.1.1/css-modules-0.1.1.qiwe-language",
+  "sha256": "7f0e560f91f7de3d3d6afc2115156811c13c8b67c09cf979d25ccf8bd7e24263"
 }

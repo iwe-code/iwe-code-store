@@ -11,12 +11,12 @@
     "ru": "Переходите к темам и вариантам стилей мобильных компонентов.",
     "es": "Abre temas y variantes de estilos en componentes móviles."
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "Apache-2.0",
   "author": "QIWE Code",
-  "minAppVersion": "1.6.11",
+  "minAppVersion": "1.7.0-rc.1",
   "dependencies": {
-    "react-native": "0.1.0"
+    "react-native": "0.1.1"
   },
   "detect": {
     "requiresPackages": [
@@ -33,9 +33,14 @@
     ]
   },
   "platforms": [
-    "all"
+    "linux-x86",
+    "linux-x86_64",
+    "macos-aarch64",
+    "macos-x86_64",
+    "windows-x86",
+    "windows-x86_64"
   ],
   "source": "https://github.com/qiwe-code/qiwe-code-packages",
-  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/react-native-unistyles-v0.1.0/react-native-unistyles-0.1.0.qiwe-language",
-  "sha256": "f1bd8ec86412b930faf5688d759b59cc0be83f187c1470c8a7d7cdf758154aed"
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/react-native-unistyles-v0.1.1/react-native-unistyles-0.1.1.qiwe-language",
+  "sha256": "f0b66ec6318e914c9b4e28d7d4baf81566ed9ffa11c185bfc4f1e4b2b01dfc57"
 }

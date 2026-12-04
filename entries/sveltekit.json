@@ -11,12 +11,12 @@
     "ru": "Переходите из ссылок в компонентах Svelte к страницам SvelteKit.",
     "es": "Abre páginas de SvelteKit desde enlaces de componentes Svelte."
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "Apache-2.0",
   "author": "QIWE Code",
   "minAppVersion": "1.6.8",
   "dependencies": {
-    "svelte": "0.1.0"
+    "svelte": "0.1.1"
   },
   "detect": {
     "rootFiles": [
@@ -38,6 +38,6 @@
     "windows-x86_64"
   ],
   "source": "https://github.com/qiwe-code/qiwe-code-packages",
-  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/sveltekit-v0.1.0/sveltekit-0.1.0.qiwe-language",
-  "sha256": "a1c728558dd1c202cc7aa566a54e664a0f36e25bc21af31c40d9bbabec39fea9"
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/sveltekit-v0.1.1/sveltekit-0.1.1.qiwe-language",
+  "sha256": "a863e57ab72a43242be20d478346a6f2dc75601cb10787d8fe2230b190db9752"
 }

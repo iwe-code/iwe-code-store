@@ -11,12 +11,12 @@
     "ru": "Переходите из NuxtLink к страницам Nuxt и открывайте автоматически импортированные компоненты и функции.",
     "es": "Abre componentes y funciones autoimportados y páginas enlazadas mediante NuxtLink."
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "Apache-2.0",
   "author": "QIWE Code",
   "minAppVersion": "1.6.8",
   "dependencies": {
-    "vue": "0.1.0"
+    "vue": "0.1.1"
   },
   "detect": {
     "rootFiles": [
@@ -40,6 +40,6 @@
     "windows-x86_64"
   ],
   "source": "https://github.com/qiwe-code/qiwe-code-packages",
-  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/nuxt-v0.1.0/nuxt-0.1.0.qiwe-language",
-  "sha256": "64bdaee1a7376c9001a22785cc69518d10417a7d5b08d678369cff414d16d469"
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/nuxt-v0.1.1/nuxt-0.1.1.qiwe-language",
+  "sha256": "c034867880c9fd78f0518161ae11646e6bff9ef679adccc98288fb03f3e3bacf"
 }

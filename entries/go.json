@@ -11,10 +11,10 @@
     "ru": "Переходите между пакетами Go и шаблонами с помощью gopls.",
     "es": "Navega por paquetes y plantillas de Go con gopls."
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "Apache-2.0",
   "author": "QIWE Code",
-  "minAppVersion": "1.6.8",
+  "minAppVersion": "1.7.0-rc.1",
   "dependencies": {},
   "detect": {
     "rootFiles": [
@@ -29,9 +29,14 @@
     ]
   },
   "platforms": [
-    "all"
+    "linux-x86",
+    "linux-x86_64",
+    "macos-aarch64",
+    "macos-x86_64",
+    "windows-x86",
+    "windows-x86_64"
   ],
   "source": "https://github.com/qiwe-code/qiwe-code-packages",
-  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/go-v0.1.0/go-0.1.0.qiwe-language",
-  "sha256": "f5ecc02e5373ff041da10930fb37251296baad7727a4114e244134c09ef5fd96"
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/go-v0.1.1/go-0.1.1.qiwe-language",
+  "sha256": "778cd77a8e0473e6b409398144931bb3b893fd02d53dda6110e5532627e26f32"
 }

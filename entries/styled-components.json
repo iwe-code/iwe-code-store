@@ -11,12 +11,12 @@
     "ru": "Редактируйте шаблоны CSS и типизированные темы в styled-components.",
     "es": "Edita plantillas CSS y temas tipados en styled-components."
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "Apache-2.0",
   "author": "QIWE Code",
-  "minAppVersion": "1.6.11",
+  "minAppVersion": "1.7.0-rc.1",
   "dependencies": {
-    "react": "0.1.0",
+    "react": "0.2.0",
     "css": "0.1.0"
   },
   "detect": {
@@ -42,6 +42,6 @@
     "windows-x86_64"
   ],
   "source": "https://github.com/qiwe-code/qiwe-code-packages",
-  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/styled-components-v0.1.0/styled-components-0.1.0.qiwe-language",
-  "sha256": "7601c71f7e688ebab173964d465f79c2a74da20f136fb4a340d496cb7aa54fa0"
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/styled-components-v0.1.1/styled-components-0.1.1.qiwe-language",
+  "sha256": "f6ba121e2d22751721c935dfc0d27638f7ae51ddd19b96681e13d64aa612110c"
 }
