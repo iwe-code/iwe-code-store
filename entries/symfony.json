@@ -1,0 +1,45 @@
+{
+  "id": "symfony",
+  "kind": "language",
+  "name": {
+    "en": "Symfony",
+    "ru": "Symfony",
+    "es": "Symfony"
+  },
+  "description": {
+    "en": "Open Twig templates, routes and service definitions.",
+    "ru": "Открывайте шаблоны Twig, маршруты и объявления сервисов.",
+    "es": "Abre plantillas Twig, rutas y definiciones de servicios."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "QIWE Code",
+  "minAppVersion": "1.7.0-rc.1",
+  "dependencies": {
+    "php": "0.1.1"
+  },
+  "detect": {
+    "rootFiles": [
+      "composer.json"
+    ],
+    "extensions": [
+      "php",
+      "twig"
+    ],
+    "requiresPackages": [
+      "symfony/framework-bundle",
+      "symfony/symfony"
+    ]
+  },
+  "platforms": [
+    "linux-x86",
+    "linux-x86_64",
+    "macos-aarch64",
+    "macos-x86_64",
+    "windows-x86",
+    "windows-x86_64"
+  ],
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/symfony-v0.1.0/symfony-0.1.0.qiwe-language",
+  "sha256": "aff3cb80da23808ce707b4f3bccb144b171c2e320ef1082ee2d6c51950f302a0"
+}

@@ -11,12 +11,12 @@
     "ru": "Открывайте шаблоны Blade и именованные маршруты.",
     "es": "Abre plantillas Blade y rutas con nombre."
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "Apache-2.0",
   "author": "QIWE Code",
-  "minAppVersion": "1.6.8",
+  "minAppVersion": "1.7.0-rc.1",
   "dependencies": {
-    "php": "0.1.0"
+    "php": "0.1.1"
   },
   "detect": {
     "rootFiles": [
@@ -35,6 +35,6 @@
     "windows-x86_64"
   ],
   "source": "https://github.com/qiwe-code/qiwe-code-packages",
-  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/laravel-v0.1.0/laravel-0.1.0.qiwe-language",
-  "sha256": "d6d12ee7a41b316c5f7a87629b18643c3b2300e5af2893cbdb02c468de5d2271"
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/laravel-v0.1.1/laravel-0.1.1.qiwe-language",
+  "sha256": "f363d5ede38932368e28de867f1aa1158e4f9511f94ff11130c4a948597eae2f"
 }

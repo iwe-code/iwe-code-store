@@ -15,6 +15,8 @@ PRE = rf"(?:{NUMBER}|[0-9]*[A-Za-z-][0-9A-Za-z-]*)"
 SEMVER = rf"{NUMBER}\.{NUMBER}\.{NUMBER}(?:-{PRE}(?:\.{PRE})*)?(?:\+[0-9A-Za-z-]+(?:\.[0-9A-Za-z-]+)*)?"
 REPO = r"https://github\.com/[A-Za-z0-9-]+/[A-Za-z0-9_.-]+"
 COMPONENT = r"[A-Za-z0-9._+-]+"
+COMPOSER_PART = r"[a-z0-9][a-z0-9_.-]*"
+PACKAGE_MARKER = rf"(?:(?:@[\w.-]+/)?[\w.-]+|{COMPOSER_PART}/{COMPOSER_PART})"
 TARGETS = {
     "macos-aarch64", "macos-x86_64", "linux-x86_64", "linux-x86",
     "linux-aarch64", "windows-x86_64", "windows-x86", "windows-aarch64",
@@ -70,7 +72,7 @@ def validate(entry):
         for field, markers in detection.items():
             if field not in ("rootFiles", "requiresPackages", "extensions"):
                 raise ValueError("Unknown project detection field")
-            pattern = r"(?:@[\w.-]+/)?[\w.-]+" if field == "requiresPackages" else r"[a-zA-Z0-9_.-]+"
+            pattern = PACKAGE_MARKER if field == "requiresPackages" else r"[a-zA-Z0-9_.-]+"
             if not isinstance(markers, list) or len(markers) > 64 or not all(
                 matches(marker, pattern) and marker not in (".", "..") and len(marker) <= 128
                 for marker in markers

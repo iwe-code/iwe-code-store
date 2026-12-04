@@ -11,12 +11,12 @@
     "ru": "Переходите к компонентам и дополняйте свойства в шаблонах Vue.",
     "es": "Navega por plantillas Vue y completa propiedades de componentes."
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "Apache-2.0",
   "author": "QIWE Code",
   "minAppVersion": "1.6.8",
   "dependencies": {
-    "typescript": "0.1.0"
+    "typescript": "0.1.1"
   },
   "detect": {
     "rootFiles": [
@@ -30,9 +30,14 @@
     ]
   },
   "platforms": [
-    "all"
+    "linux-x86",
+    "linux-x86_64",
+    "macos-aarch64",
+    "macos-x86_64",
+    "windows-x86",
+    "windows-x86_64"
   ],
   "source": "https://github.com/qiwe-code/qiwe-code-packages",
-  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/vue-v0.1.0/vue-0.1.0.qiwe-language",
-  "sha256": "6d8cec9d9bcaacfd34b1eff2d19ee35d6265f222352207af3111eea33b156151"
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/vue-v0.1.1/vue-0.1.1.qiwe-language",
+  "sha256": "1f896bcd10d2b1929cb331935fa08795bc45c4ccee1406ec2722067c93267b85"
 }

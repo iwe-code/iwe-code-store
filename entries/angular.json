@@ -11,12 +11,12 @@
     "ru": "Переходите к определениям из файлов и встроенных шаблонов Angular.",
     "es": "Navega desde plantillas Angular externas e integradas."
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "Apache-2.0",
   "author": "QIWE Code",
   "minAppVersion": "1.6.8",
   "dependencies": {
-    "typescript": "0.1.0"
+    "typescript": "0.1.1"
   },
   "detect": {
     "rootFiles": [
@@ -31,9 +31,14 @@
     ]
   },
   "platforms": [
-    "all"
+    "linux-x86",
+    "linux-x86_64",
+    "macos-aarch64",
+    "macos-x86_64",
+    "windows-x86",
+    "windows-x86_64"
   ],
   "source": "https://github.com/qiwe-code/qiwe-code-packages",
-  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/angular-v0.1.0/angular-0.1.0.qiwe-language",
-  "sha256": "15e5809e98fbcb49ab160ceabcfc571637abc51dbab02736c7b05e7948007bd2"
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/angular-v0.1.1/angular-0.1.1.qiwe-language",
+  "sha256": "124b035124838dcd146a47637e1743d36721ee3c7bf97003a22a7064cbab016d"
 }

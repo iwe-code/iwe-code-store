@@ -11,7 +11,7 @@
     "ru": "Переходите по импортам и дополняйте код JavaScript и TypeScript.",
     "es": "Navega por importaciones y completa código JavaScript y TypeScript."
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "Apache-2.0",
   "author": "QIWE Code",
   "minAppVersion": "1.6.8",
@@ -34,9 +34,14 @@
     ]
   },
   "platforms": [
-    "all"
+    "linux-x86",
+    "linux-x86_64",
+    "macos-aarch64",
+    "macos-x86_64",
+    "windows-x86",
+    "windows-x86_64"
   ],
   "source": "https://github.com/qiwe-code/qiwe-code-packages",
-  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/typescript-v0.1.0/typescript-0.1.0.qiwe-language",
-  "sha256": "e121eacb86f8f0bfe7724d5af05a7d607aa4e3c8032adf0292d6a1f301ecbe91"
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/typescript-v0.1.1/typescript-0.1.1.qiwe-language",
+  "sha256": "4dd64f11050abec6255129f7c17c3ab3308a87a2748068c7a1955eb6a33cc091"
 }

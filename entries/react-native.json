@@ -11,12 +11,12 @@
     "ru": "Дополняйте мобильные стили и переходите к их объявлениям.",
     "es": "Completa estilos móviles y abre sus definiciones."
   },
-  "version": "0.1.0",
+  "version": "0.1.1",
   "license": "Apache-2.0",
   "author": "QIWE Code",
-  "minAppVersion": "1.6.11",
+  "minAppVersion": "1.7.0-rc.1",
   "dependencies": {
-    "react": "0.1.0"
+    "react": "0.2.0"
   },
   "detect": {
     "requiresPackages": [
@@ -33,9 +33,14 @@
     ]
   },
   "platforms": [
-    "all"
+    "linux-x86",
+    "linux-x86_64",
+    "macos-aarch64",
+    "macos-x86_64",
+    "windows-x86",
+    "windows-x86_64"
   ],
   "source": "https://github.com/qiwe-code/qiwe-code-packages",
-  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/react-native-v0.1.0/react-native-0.1.0.qiwe-language",
-  "sha256": "c30f1c73bb8d4e044d6f2247c6fb62b313d48ebd49d7b35a64ea4a0bba86205d"
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/react-native-v0.1.1/react-native-0.1.1.qiwe-language",
+  "sha256": "d97b53cda08673e0382917691792be47a55c0a517139c2e631c96d894b159e40"
 }
