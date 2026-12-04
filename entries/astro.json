@@ -1,0 +1,38 @@
+{
+  "id": "astro",
+  "kind": "language",
+  "name": {
+    "en": "Astro",
+    "ru": "Astro",
+    "es": "Astro"
+  },
+  "description": {
+    "en": "Complete and navigate Astro components, templates and styles.",
+    "ru": "Дополняйте код и переходите к объявлениям в компонентах, шаблонах и стилях Astro.",
+    "es": "Completa código y navega por componentes, plantillas y estilos de Astro."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "QIWE Code",
+  "minAppVersion": "1.6.8",
+  "dependencies": {
+    "typescript": "0.1.0"
+  },
+  "detect": {
+    "rootFiles": [
+      "package.json"
+    ],
+    "requiresPackages": [
+      "astro"
+    ],
+    "extensions": [
+      "astro"
+    ]
+  },
+  "platforms": [
+    "all"
+  ],
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/astro-v0.1.0/astro-0.1.0.qiwe-language",
+  "sha256": "a5f00e96c54b96222d1d8ea629f552863c772269b6d3e1c952941000809368bd"
+}

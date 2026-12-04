@@ -1,0 +1,35 @@
+{
+  "id": "less",
+  "kind": "language",
+  "name": {
+    "en": "Less",
+    "ru": "Less",
+    "es": "Less"
+  },
+  "description": {
+    "en": "Complete properties and navigate declarations in Less files.",
+    "ru": "Дополняйте свойства и переходите к объявлениям в файлах Less.",
+    "es": "Completa propiedades y abre declaraciones en archivos Less."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "QIWE Code",
+  "minAppVersion": "1.6.11",
+  "dependencies": {},
+  "detect": {
+    "extensions": [
+      "less"
+    ]
+  },
+  "platforms": [
+    "linux-x86",
+    "linux-x86_64",
+    "macos-aarch64",
+    "macos-x86_64",
+    "windows-x86",
+    "windows-x86_64"
+  ],
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/less-v0.1.0/less-0.1.0.qiwe-language",
+  "sha256": "1b875f2b0aff7caa1c76b0d2c3ee275f1bb696e515e830447f3e0580237cb407"
+}

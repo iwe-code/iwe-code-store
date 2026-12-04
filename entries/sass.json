@@ -1,0 +1,30 @@
+{
+  "id": "sass",
+  "kind": "language",
+  "name": {
+    "en": "Sass",
+    "ru": "Sass",
+    "es": "Sass"
+  },
+  "description": {
+    "en": "Navigate variables and mixins in indented Sass stylesheets.",
+    "ru": "Переходите к переменным и примесям в Sass с отступами.",
+    "es": "Navega a variables y mixins en hojas Sass con sangría."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "QIWE Code",
+  "minAppVersion": "1.6.11",
+  "dependencies": {},
+  "detect": {
+    "extensions": [
+      "sass"
+    ]
+  },
+  "platforms": [
+    "all"
+  ],
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/sass-v0.1.0/sass-0.1.0.qiwe-language",
+  "sha256": "63bdbfaa9070d8b77342c4a65156827271dd0031d50358c03a3c4475e56e3cee"
+}

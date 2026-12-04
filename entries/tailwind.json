@@ -1,0 +1,42 @@
+{
+  "id": "tailwind",
+  "kind": "language",
+  "name": {
+    "en": "Tailwind CSS",
+    "ru": "Tailwind CSS",
+    "es": "Tailwind CSS"
+  },
+  "description": {
+    "en": "Complete utility classes and inspect their CSS rules.",
+    "ru": "Дополняйте классы Tailwind и просматривайте их правила CSS.",
+    "es": "Completa las clases de Tailwind y consulta sus reglas CSS."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "QIWE Code",
+  "minAppVersion": "1.6.8",
+  "dependencies": {},
+  "detect": {
+    "rootFiles": [
+      "package.json"
+    ],
+    "requiresPackages": [
+      "tailwindcss"
+    ],
+    "extensions": [
+      "html",
+      "tsx",
+      "jsx",
+      "vue",
+      "svelte",
+      "css",
+      "astro"
+    ]
+  },
+  "platforms": [
+    "all"
+  ],
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/tailwind-v0.1.0/tailwind-0.1.0.qiwe-language",
+  "sha256": "74a30f889aa66ab6c467e9c21bb1aa9265186f2f4a4df3a417ffcdad0d71e075"
+}

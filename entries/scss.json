@@ -1,0 +1,30 @@
+{
+  "id": "scss",
+  "kind": "language",
+  "name": {
+    "en": "SCSS",
+    "ru": "SCSS",
+    "es": "SCSS"
+  },
+  "description": {
+    "en": "Complete properties and navigate declarations in SCSS files.",
+    "ru": "Дополняйте свойства и переходите к объявлениям в файлах SCSS.",
+    "es": "Completa propiedades y abre declaraciones en archivos SCSS."
+  },
+  "version": "0.1.0",
+  "license": "Apache-2.0",
+  "author": "QIWE Code",
+  "minAppVersion": "1.6.11",
+  "dependencies": {},
+  "detect": {
+    "extensions": [
+      "scss"
+    ]
+  },
+  "platforms": [
+    "all"
+  ],
+  "source": "https://github.com/qiwe-code/qiwe-code-packages",
+  "url": "https://github.com/qiwe-code/qiwe-code-packages/releases/download/scss-v0.1.0/scss-0.1.0.qiwe-language",
+  "sha256": "f82708995107f60a598528a1db176ba1308d16cc81c1fec3152ce8c04be5e84d"
+}
