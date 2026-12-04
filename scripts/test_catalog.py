@@ -22,6 +22,16 @@ def record(identifier="ocean", **updates):
 
 
 class CatalogTests(unittest.TestCase):
+    def test_project_detection_accepts_composer_and_npm_dependencies(self):
+        entry = record(kind="language")
+        entry["url"] = entry["url"].replace("ocean.json", "ocean.qiwe-language")
+        for value in ("symfony/framework-bundle", "@angular/core", "typescript"):
+            with self.subTest(value=value):
+                catalog.validate(dict(entry, detect={"requiresPackages": [value]}))
+        for value in ("../framework", "symfony/..", "symfony//framework", "a/b/c", "/core"):
+            with self.subTest(value=value), self.assertRaises(ValueError):
+                catalog.validate(dict(entry, detect={"requiresPackages": [value]}))
+
     def test_builds_localized_catalog_in_id_order(self):
         with TemporaryDirectory() as directory:
             path = Path(directory)

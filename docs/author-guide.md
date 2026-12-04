@@ -192,6 +192,8 @@ PY
 | `dependencies` | Use `{}` or map store package IDs to exact versions. Vue's record requires `{"typescript":"0.1.0"}`. |
 | `detect` | Optional for language packages. Use `rootFiles`, `requiresPackages` and/or `extensions` to suggest support when opening a project. |
 
+In `requiresPackages`, specify a project dependency such as `typescript`, `@angular/core`, or `symfony/framework-bundle`.
+
 Store dependencies and external tools are separate. The Vue store dependency installs the TypeScript package.
 Users still need the compatible Vue server and project libraries.
 Every store dependency must support all platforms listed by its dependent.
